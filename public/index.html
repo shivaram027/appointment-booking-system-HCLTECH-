@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Doctor Appointment Booking</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="page">
+    <section class="booking-card">
+      <p class="eyebrow">HEALTHCARE APPOINTMENTS</p>
+      <h1>Book a Doctor Appointment</h1>
+      <p class="intro">Enter your details and choose an available doctor and time slot.</p>
+      <form id="bookingForm">
+        <label for="patientName">Patient name</label>
+        <input id="patientName" type="text" placeholder="Enter patient name" minlength="2" required>
+        <label for="phone">Phone number</label>
+        <input id="phone" type="tel" placeholder="10-digit mobile number" maxlength="10" required>
+        <label for="doctor">Select doctor</label>
+        <select id="doctor" required>
+          <option value="">Choose a doctor</option>
+          <option>Dr. Anil Kumar</option>
+          <option>Dr. Priya Sharma</option>
+          <option>Dr. Rahul Reddy</option>
+        </select>
+        <label for="timeSlot">Select time slot</label>
+        <select id="timeSlot" required>
+          <option value="">Choose a time slot</option>
+          <option>09:00 AM</option><option>10:00 AM</option>
+          <option>11:00 AM</option><option>02:00 PM</option>
+          <option>03:00 PM</option><option>04:00 PM</option>
+        </select>
+        <button id="bookButton" type="submit">Book appointment</button>
+      </form>
+      <div id="message" class="message" role="status" aria-live="polite"></div>
+    </section>
+
+    <section class="appointments-card">
+      <div class="list-heading">
+        <div><p class="eyebrow">YOUR BOOKINGS</p><h2>Appointments</h2></div>
+        <button id="refreshButton" class="secondary-button" type="button">Refresh</button>
+      </div>
+      <div id="appointmentList"><p class="empty">Loading appointments...</p></div>
+    </section>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,22 @@
+* { box-sizing: border-box; }
+body { margin: 0; padding: 36px 16px; background: #f3f6fa; color: #202938; font-family: Arial, sans-serif; }
+.page { width: min(100%, 900px); margin: 0 auto; display: grid; grid-template-columns: 1fr 1fr; gap: 22px; align-items: start; }
+.booking-card, .appointments-card { padding: 26px; background: #fff; border: 1px solid #e4e9f0; border-radius: 14px; box-shadow: 0 8px 24px rgba(25,45,75,.05); }
+.eyebrow { margin: 0 0 9px; color: #5377a5; font-size: 11px; font-weight: bold; letter-spacing: 1.2px; }
+h1 { margin: 0; font-size: 25px; line-height: 1.2; } h2 { margin: 0; font-size: 20px; }
+.intro { margin: 10px 0 22px; color: #697586; font-size: 14px; line-height: 1.5; }
+label { display: block; margin: 15px 0 7px; font-size: 13px; font-weight: bold; }
+input, select { width: 100%; padding: 12px; color: #263244; background: white; border: 1px solid #d5dce6; border-radius: 8px; font: inherit; }
+input:focus, select:focus { outline: 2px solid #b9d3f5; border-color: #548acb; }
+button { border: 0; border-radius: 8px; cursor: pointer; font: inherit; font-weight: bold; }
+#bookButton { width: 100%; margin-top: 22px; padding: 13px; color: white; background: #2867b2; }
+#bookButton:disabled { opacity: .6; cursor: wait; }
+.message { margin-top: 16px; font-size: 13px; line-height: 1.5; }
+.message.success { color: #187344; } .message.error { color: #b42318; }
+.list-heading { display: flex; align-items: center; justify-content: space-between; gap: 10px; margin-bottom: 18px; }
+.secondary-button { padding: 9px 12px; color: #285d9b; background: #edf4fc; font-size: 12px; }
+.appointment { padding: 13px 0; border-top: 1px solid #e8edf3; }
+.appointment strong { display: block; margin-bottom: 5px; font-size: 14px; }
+.appointment p, .empty { margin: 4px 0; color: #687587; font-size: 13px; line-height: 1.45; }
+.appointment-id { color: #2867b2 !important; font-weight: bold; }
+@media (max-width: 700px) { .page { grid-template-columns: 1fr; } .booking-card, .appointments-card { padding: 20px; } }
